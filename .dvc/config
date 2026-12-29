@@ -1,0 +1,4 @@
+[core]
+    remote = storage
+['remote "storage"']
+    url = https://raw.githubusercontent.com/wgrodzka/assignment6_dvc/main
