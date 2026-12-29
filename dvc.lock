@@ -5,8 +5,8 @@ stages:
     deps:
     - path: data/raw/data.csv
       hash: md5
-      md5: 4d301abed5efe50eccda350cde38e0eb
-      size: 2777
+      md5: d365cac4cfb4a3a87028a4eda0344d59
+      size: 1542
     - path: src/preprocess.py
       hash: md5
       md5: aa231900503a80fba44ea5c8685fbb24
@@ -14,23 +14,23 @@ stages:
     outs:
     - path: data/processed/test.csv
       hash: md5
-      md5: 22b0f22c0b03147af08b8c7cc6dc061a
-      size: 2230
+      md5: a4d99b20265f9e8c90cfc428034bcf45
+      size: 1170
     - path: data/processed/train.csv
       hash: md5
-      md5: 0e851dc4ae6f8adf8fe5ce1cb646a667
-      size: 5109
+      md5: 83d4d834e638af8b256926a3d8dc151e
+      size: 2677
   train:
     cmd: python src/train.py
     deps:
     - path: data/processed/test.csv
       hash: md5
-      md5: 22b0f22c0b03147af08b8c7cc6dc061a
-      size: 2230
+      md5: a4d99b20265f9e8c90cfc428034bcf45
+      size: 1170
     - path: data/processed/train.csv
       hash: md5
-      md5: 0e851dc4ae6f8adf8fe5ce1cb646a667
-      size: 5109
+      md5: 83d4d834e638af8b256926a3d8dc151e
+      size: 2677
     - path: src/train.py
       hash: md5
       md5: 7ab7c915c35ddb5f115c8031a055e330
@@ -38,13 +38,13 @@ stages:
     outs:
     - path: metrics.json
       hash: md5
-      md5: b62aa08bb91973f5d76cc6bf9fe2e7bd
+      md5: ca890a3308f83ebe6c7d44576f944da1
       size: 20
     - path: models/model.joblib
       hash: md5
-      md5: ad2d4383da488bca07267f47aaade3be
-      size: 1327
+      md5: 9b4f559942f21b368d388eb29c3e037c
+      size: 1231
     - path: roc.png
       hash: md5
-      md5: 9d5e95793edde8bd1a7e2c8284eceb8f
-      size: 44074
+      md5: 332a3bb35fee29bd2528f7224fa69b36
+      size: 44641
